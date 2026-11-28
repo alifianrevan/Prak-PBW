@@ -30,5 +30,5 @@ mysqli_query($koneksi, $sqlCreateTable);
 
 mysqli_set_charset($koneksi, 'utf8mb4');
 
-echo "Database terkoneksi & siap digunakan!";
+// echo "Database terkoneksi & siap digunakan!";
 ?>

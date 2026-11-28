@@ -19,7 +19,8 @@
         <td>Rp <?= number_format($row['harga'], 0, ',', '.'); ?></td>
         <td><?= $row['stok']; ?></td>
         <td>
-            <a href="index.php?action=edit&id=<?= $row['id']; ?>">Edit</a>
+            <a href="index.php?action=edit&id=<?= $row['id']; ?>">Edit</a> |
+            <a href="index.php?action=delete&id=<?= $row['id']; ?>" onclick="return confirm('Yakin ingin menghapus produk ini?')">Hapus</a>
         </td>
     </tr>
     <?php } ?>

@@ -52,5 +52,15 @@ class ProdukController
         $item = $this->model->getProdukById($id);
         include "views/produk/edit.php";
     }
+
+    public function delete()
+    {
+        $id = $_GET['id'] ?? null;
+        if ($id) {
+            $this->model->deleteProduk($id);
+        }
+        header("Location: index.php");
+        exit;
+    }
 }
 ?>

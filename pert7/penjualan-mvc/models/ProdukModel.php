@@ -41,5 +41,12 @@ class ProdukModel
         $sql = "UPDATE produk SET nama_produk = '$nama_produk', harga = '$harga', stok = '$stok' WHERE id = '$id'";
         return mysqli_query($this->koneksi, $sql);
     }
+
+    public function deleteProduk($id)
+    {
+        $id = mysqli_real_escape_string($this->koneksi, $id);
+        $sql = "DELETE FROM produk WHERE id = '$id'";
+        return mysqli_query($this->koneksi, $sql);
+    }
 }
 ?>
